@@ -1,0 +1,17 @@
+{
+  "account_id": "ai-programming",
+  "generated_at": "2026-07-15T18:00:00+08:00",
+  "items": [
+    {
+      "product": "Codex Skills",
+      "title": "我会优先装的 10 个 Codex Skill",
+      "claim": "做 Java 和 AI 开发，我会先装 openai-docs、control-in-app-browser、github、gh-fix-ci，覆盖官方资料、页面验收、仓库定位和 CI 排障。",
+      "limitation": "这不是下载量榜，排序来自官方说明和日常使用频率。Plugin 会更新，安装前仍要看当前说明。",
+      "source_name": "OpenAI Plugins",
+      "source_url": "https://github.com/openai/plugins",
+      "published_at": "2026-07-15T18:00:00+08:00",
+      "content_kind": "evergreen",
+      "evidence": "OpenAI 官方插件仓库说明 Plugin 可以包含 skills、commands、hooks、apps 和 MCP；本清单同时核对了当前环境中 10 个官方 Skill 的名称、触发条件和工作流说明。排序属于面向 Java/AI 开发者的编辑判断，不声称代表热度。"
+    }
+  ]
+}

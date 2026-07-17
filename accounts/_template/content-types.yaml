@@ -1,0 +1,4 @@
+{
+  "content_types": ["summary", "checklist", "steps", "comparison", "warning", "prompt-card"],
+  "default_tags": ["知识分享"]
+}

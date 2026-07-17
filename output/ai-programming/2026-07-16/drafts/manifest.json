@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-07-16T18:00:00+08:00",
+  "account_id": "ai-programming",
+  "mode": "codex",
+  "posts": 0,
+  "images_per_post": [],
+  "image_size": [
+    1080,
+    1440
+  ],
+  "layout_issues": [],
+  "quality_issues": [],
+  "stage_artifacts": [
+    "discovery.json",
+    "analysis.json"
+  ],
+  "manual_review_required": true
+}

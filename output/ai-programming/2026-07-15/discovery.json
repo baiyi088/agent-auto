@@ -1,0 +1,28 @@
+{
+  "account_id": "ai-programming",
+  "generated_at": "2026-07-15T18:00:00+08:00",
+  "items": [
+    {
+      "product": "Codex CLI",
+      "title": "Codex 的自动审查回退修复，先核对本地版本",
+      "claim": "OpenAI 在 2026 年 7 月 13 日发布的 Codex CLI 0.144.2 中，恢复了此前 Guardian 自动审查策略、请求格式和工具行为，并回滚了一次提示词回归问题。",
+      "limitation": "官方说明只确认该版本修复了自动审查相关回归，不代表所有环境都会遇到此问题，也不能替代团队回归验证。",
+      "source_name": "OpenAI Codex Changelog",
+      "source_url": "https://developers.openai.com/codex/changelog/",
+      "published_at": "2026-07-13T12:00:00+08:00",
+      "content_kind": "update",
+      "evidence": "官方 changelog 的 2026-07-13 条目明确写明：Codex CLI 0.144.2 恢复此前 Guardian auto-review policy、request format 和 tool behavior，并回滚 prompting regression。"
+    },
+    {
+      "product": "Codex",
+      "title": "iOS 端 Codex 任务新增内联可视化",
+      "claim": "OpenAI 在 2026 年 7 月 13 日的 ChatGPT for iOS 1.2026.188 更新中，为 Codex tasks 增加了内联可视化支持，同时改进了任务创建与管理、工具活动样式和进度提示。",
+      "limitation": "该更新针对 ChatGPT for iOS；不同账号、地区和任务类型的实际可见能力可能不同，官方条目没有承诺所有任务都会展示同一种可视化。",
+      "source_name": "OpenAI Codex Changelog",
+      "source_url": "https://developers.openai.com/codex/changelog/",
+      "published_at": "2026-07-13T12:00:00+08:00",
+      "content_kind": "update",
+      "evidence": "官方 changelog 的 2026-07-13 iOS 1.2026.188 条目明确写明 Added support for inline visualizations in Codex tasks，并列出任务管理、工具活动样式和进度提示的改进。"
+    }
+  ]
+}

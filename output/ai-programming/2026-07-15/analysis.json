@@ -1,0 +1,38 @@
+{
+  "account_id": "ai-programming",
+  "generated_at": "2026-07-15T18:00:00+08:00",
+  "items": [
+    {
+      "topic": "Codex 的自动审查回退修复，先核对本地版本",
+      "product": "Codex CLI",
+      "source_url": "https://developers.openai.com/codex/changelog/",
+      "score": 97,
+      "target_user": "有一定经验、希望把 AI 精准用进 Java 日常开发的程序员",
+      "recommended_angles": [
+        "自动审查这类流程最怕的不是报错，而是行为悄悄变了：同一份任务配置，今天和昨天得到的审查边界不一样。排查时如果只看提示词，很容易忽略实际运行的 CLI 版本。",
+        "如果你的团队依赖 Guardian 自动审查，先用 `codex --version` 核对当前版本；需要复现旧行为时，再按官方 changelog 给出的 `npm install -g @openai/codex@0.144.2` 更新。"
+      ],
+      "avoid_points": [
+        "官方说明只确认该版本修复了自动审查相关回归，不代表所有环境都会遇到此问题，也不能替代团队回归验证。"
+      ],
+      "selected": true,
+      "rejection_reasons": []
+    },
+    {
+      "topic": "iOS 端 Codex 任务新增内联可视化",
+      "product": "Codex",
+      "source_url": "https://developers.openai.com/codex/changelog/",
+      "score": 97,
+      "target_user": "有一定经验、希望把 AI 精准用进 Java 日常开发的程序员",
+      "recommended_angles": [
+        "人在路上看 Agent 跑任务，最难受的通常不是不能点按钮，而是不知道它卡在读文件、调用工具，还是已经等人确认。只有一串日志时，判断成本会很高。",
+        "移动端跟进长任务时，可以先确认 App 已更新到 1.2026.188，再观察任务内是否出现内联可视化与改进后的进度反馈；重要代码结论仍回到仓库和原始 diff 核验。"
+      ],
+      "avoid_points": [
+        "该更新针对 ChatGPT for iOS；不同账号、地区和任务类型的实际可见能力可能不同，官方条目没有承诺所有任务都会展示同一种可视化。"
+      ],
+      "selected": true,
+      "rejection_reasons": []
+    }
+  ]
+}

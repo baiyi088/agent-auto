@@ -1,0 +1,13 @@
+我会优先装的 10 个 Codex Skill
+
+Skill 越装越多，不一定越好用。收藏了一堆能力，真正写代码时还是一句「帮我改一下」，说明缺的不是数量，而是和日常任务的对应关系。
+
+做 Java 和 AI 开发，我会先装 openai-docs、control-in-app-browser、github、gh-fix-ci，覆盖官方资料、页面验收、仓库定位和 CI 排障。
+
+我会把前 8 个当现成工具，最后 2 个当扩展入口。尤其 skill-creator，等同一套流程重复几次再封装，比第一天就造 Skill 更稳。
+
+然后补 gh-address-comments、yeet、agents-sdk、openai-api-troubleshooting，处理 PR 意见、提交发布、Agent 原型和 API 报错。最后才是 skill-installer 与 skill-creator。
+
+这不是下载量榜，排序来自官方说明和日常使用频率。Plugin 会更新，安装前仍要看当前说明。第一次只装 openai-docs、github、gh-fix-ci，用一周后再按真实缺口补齐。最后一页给了安装顺序。
+
+#Codex Skills #Java开发 #AI编程 #开发效率

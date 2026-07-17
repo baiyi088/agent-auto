@@ -1,0 +1,55 @@
+{
+  "template": "engineering-carousel",
+  "style_id": "developer-paper",
+  "page_count": 6,
+  "pages": [
+    {
+      "role": "cover",
+      "title": "自动审查突然变了？",
+      "subtitle": "先别改提示词，先核对 Codex CLI 版本"
+    },
+    {
+      "role": "problem",
+      "title": "最容易漏掉的是版本",
+      "points": [
+        "同一份任务配置，审查边界却发生变化",
+        "排查时只盯着提示词，很容易走偏",
+        "没有记录 CLI 版本，问题很难复现"
+      ]
+    },
+    {
+      "role": "fact",
+      "title": "0.144.2 修复了什么",
+      "points": [
+        "恢复此前的 Guardian 自动审查策略",
+        "恢复原有请求格式和工具行为",
+        "回滚了一次提示词回归问题"
+      ]
+    },
+    {
+      "role": "workflow",
+      "title": "放进 Java 研发流程看",
+      "steps": [
+        "记录本地 CLI 版本",
+        "选择低风险 Java 仓库",
+        "执行一次自动审查",
+        "核对请求与工具调用"
+      ]
+    },
+    {
+      "role": "action",
+      "title": "建议先做这 3 步",
+      "points": [
+        "运行 codex --version 记录当前版本",
+        "固定团队环境，避免每个人行为不同",
+        "完成小范围回归后再进入正式仓库"
+      ]
+    },
+    {
+      "role": "conclusion",
+      "title": "版本也要进入排障记录",
+      "conclusion": "Agent 行为突然变化时，不要只排查提示词。模型、CLI 版本和实际工具调用应该一起记录。",
+      "boundary": "官方只确认该版本修复了相关回归，不代表所有环境都会遇到，也不能替代团队自己的回归验证。"
+    }
+  ]
+}

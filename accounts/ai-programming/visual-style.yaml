@@ -1,0 +1,23 @@
+{
+  "theme_id": "developer-paper",
+  "canvas": {"ratio": "3:4", "width": 1080, "height": 1440},
+  "fonts": {"primary": "Microsoft YaHei", "title_size": 72, "body_size": 33},
+  "spacing": {"margin": 84, "section_gap": 44},
+  "colors": {"background": "#FFFDF8", "text": "#1C1F26", "muted": "#5B606B", "accent": "#EB5C3E"},
+  "icon_style": "line",
+  "logo": null,
+  "footer": "开发者笔记",
+  "cover_layout": "left-aligned",
+  "carousel": {
+    "page_count_min": 6,
+    "page_count_max": 10,
+    "safe_margin": 84,
+    "minimum_body_size": 30,
+    "module_gap_min": 28,
+    "module_gap_max": 48,
+    "content_fill_min": 0.60,
+    "content_fill_max": 0.75
+  },
+  "allowed": ["代码块", "终端命令", "流程图", "对比卡片", "真实产品截图"],
+  "forbidden": ["机器人", "AI大脑", "蓝紫渐变", "赛博朋克", "虚构产品界面"]
+}

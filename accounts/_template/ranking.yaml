@@ -1,0 +1,4 @@
+{
+  "weights": {"timeliness": 0.20, "relevance": 0.20, "usefulness": 0.25, "novelty": 0.15, "visual_potential": 0.10, "credibility": 0.10},
+  "rules": {"minimum_credibility": 70, "maximum_age_hours": 72, "reject_if_no_primary_source": false, "reject_keywords": [], "required_keywords": []}
+}

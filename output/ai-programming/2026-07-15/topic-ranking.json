@@ -1,0 +1,15 @@
+{
+  "account_id": "ai-programming",
+  "topics": [
+    {
+      "title": "Codex 的自动审查回退修复，先核对本地版本",
+      "score": 97,
+      "source_url": "https://developers.openai.com/codex/changelog/"
+    },
+    {
+      "title": "iOS 端 Codex 任务新增内联可视化",
+      "score": 97,
+      "source_url": "https://developers.openai.com/codex/changelog/"
+    }
+  ]
+}

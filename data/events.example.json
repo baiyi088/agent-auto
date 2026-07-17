@@ -1,0 +1,35 @@
+{
+  "generated_by": "codex",
+  "events": [
+    {
+      "product": "Codex",
+      "title": "小红书标题",
+      "claim": "可由官方原文直接支持的事实",
+      "action": "读者可以采取的具体动作",
+      "limitation": "能力边界或未验证部分",
+      "source_name": "OpenAI Codex Changelog",
+      "source_url": "https://developers.openai.com/codex/changelog/",
+      "published_at": "2026-07-13T12:00:00+08:00",
+      "evidence": "官方页面中的证据摘要",
+      "cover_text": "不超过 14 字的封面标题",
+      "reader_problem": "读者正在面对的具体问题",
+      "opinion": "克制且不虚构体验的第一人称判断",
+      "recommendation": "结合事实给出的建议",
+      "visual": {
+        "cover_title": "不超过14字的封面标题",
+        "cover_subtitle": "一句具体价值说明",
+        "problem_title": "为什么值得关注",
+        "problem_points": ["真实问题一", "真实问题二", "真实问题三"],
+        "fact_title": "官方更新了什么",
+        "fact_points": ["事实一", "事实二", "事实三"],
+        "workflow_title": "放进 Java 研发流程看",
+        "workflow_steps": ["核对变化", "映射仓库", "小范围验证", "记录边界"],
+        "action_title": "建议先做这 3 步",
+        "action_points": ["动作一", "动作二", "动作三"],
+        "conclusion_title": "我的建议",
+        "conclusion": "一条克制、明确的最终判断",
+        "boundary": "发布前必须保留的能力边界"
+      }
+    }
+  ]
+}

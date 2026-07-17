@@ -1,0 +1,22 @@
+{
+  "account_id": "ai-programming",
+  "generated_at": "2026-07-15T18:00:00+08:00",
+  "items": [
+    {
+      "topic": "我会优先装的 10 个 Codex Skill",
+      "product": "Codex Skills",
+      "source_url": "https://github.com/openai/plugins",
+      "score": 95,
+      "target_user": "有一定经验、希望把 AI 精准用进 Java 日常开发的程序员",
+      "recommended_angles": [
+        "Skill 越装越多，不一定越好用。收藏了一堆能力，真正写代码时还是一句「帮我改一下」，说明缺的不是数量，而是和日常任务的对应关系。",
+        "然后补 gh-address-comments、yeet、agents-sdk、openai-api-troubleshooting，处理 PR 意见、提交发布、Agent 原型和 API 报错。最后才是 skill-installer 与 skill-creator。"
+      ],
+      "avoid_points": [
+        "这不是下载量榜，排序来自官方说明和日常使用频率。Plugin 会更新，安装前仍要看当前说明。"
+      ],
+      "selected": true,
+      "rejection_reasons": []
+    }
+  ]
+}

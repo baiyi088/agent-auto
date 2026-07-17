@@ -1,0 +1,24 @@
+{
+  "account_id": "ai-programming",
+  "name": "Java AI 实战派",
+  "domain": "Java 开发与 AI 编程提效",
+  "target_audience": "有一定经验、希望把 AI 精准用进 Java 日常开发的程序员",
+  "positioning": "以有经验的 Java 开发者视角，只分享能落到真实研发流程的 AI 用法、边界和判断",
+  "content_pillars": ["Java 开发提效", "AI 编程工作流", "代码排障与重构", "工具更新与避坑"],
+  "forbidden_content": [
+    "未经核验的事实"
+  ],
+  "keywords": ["Java", "Spring", "AI", "Codex", "Claude Code", "Agent", "MCP", "编程"],
+  "writing_style": "像有经验的 Java 程序员给同行分享，直接、具体、克制，不装专家",
+  "title_style": "Java 开发问题、真实场景或明确结论先行",
+  "forbidden_expressions": [
+    "震惊",
+    "封神",
+    "吊打"
+  ],
+  "daily_output_count": 3,
+  "recommended_publish_times": [
+    "12:00",
+    "20:00"
+  ]
+}

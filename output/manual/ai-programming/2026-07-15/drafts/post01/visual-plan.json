@@ -1,0 +1,105 @@
+{
+  "template": "engineering-carousel",
+  "style_id": "developer-paper",
+  "page_count": 7,
+  "pages": [
+    {
+      "role": "cover",
+      "filename": "01_cover.png",
+      "title": "10个实用Skills",
+      "subtitle": "按 Java × AI 开发的真实使用频率来排"
+    },
+    {
+      "role": "skill-pair",
+      "filename": "02_docs_browser.png",
+      "title": "先解决查资料与验收",
+      "items": [
+        {
+          "rank": 1,
+          "name": "openai-docs",
+          "use": "查当前官方文档、模型和 API，用来源代替记忆"
+        },
+        {
+          "rank": 2,
+          "name": "control-in-app-browser",
+          "use": "打开页面、点流程、看截图，验收本地 Web 功能"
+        }
+      ]
+    },
+    {
+      "role": "skill-pair",
+      "filename": "03_github_ci.png",
+      "title": "仓库和 CI 是高频区",
+      "items": [
+        {
+          "rank": 3,
+          "name": "github",
+          "use": "快速看懂仓库、Issue 和 PR，再分流到具体任务"
+        },
+        {
+          "rank": 4,
+          "name": "gh-fix-ci",
+          "use": "读取 Actions 日志，先定位根因，再做小范围修复"
+        }
+      ]
+    },
+    {
+      "role": "skill-pair",
+      "filename": "04_pr_workflow.png",
+      "title": "把 PR 收尾做完整",
+      "items": [
+        {
+          "rank": 5,
+          "name": "gh-address-comments",
+          "use": "整理未解决评论，把每处修改对应到评审意见"
+        },
+        {
+          "rank": 6,
+          "name": "yeet",
+          "use": "确认改动范围后，提交、推送并创建草稿 PR"
+        }
+      ]
+    },
+    {
+      "role": "skill-pair",
+      "filename": "05_agent_api.png",
+      "title": "做 AI 应用再补这两个",
+      "items": [
+        {
+          "rank": 7,
+          "name": "agents-sdk",
+          "use": "把想法做成可运行 Agent，并补最小验证和评估"
+        },
+        {
+          "rank": 8,
+          "name": "openai-api-troubleshooting",
+          "use": "区分网络、鉴权、额度、限流和模型权限问题"
+        }
+      ]
+    },
+    {
+      "role": "skill-pair",
+      "filename": "06_extend_skills.png",
+      "title": "最后才是扩展能力",
+      "items": [
+        {
+          "rank": 9,
+          "name": "skill-installer",
+          "use": "查看并安装官方或指定仓库里的 Skill"
+        },
+        {
+          "rank": 10,
+          "name": "skill-creator",
+          "use": "把反复出现的团队流程封装成可复用能力"
+        }
+      ]
+    },
+    {
+      "role": "conclusion",
+      "filename": "07_start_here.png",
+      "title": "第一次只装这 3 个",
+      "conclusion": "openai-docs + github + gh-fix-ci。先让资料核验、仓库理解和 CI 排障形成闭环，再按真实缺口增加 Skill。",
+      "boundary": "这份排名看的是 Java 与 AI 开发的日常价值，不是下载量榜。当前 Skill 名称和可用范围可能随 Plugin 更新。"
+    }
+  ]
+}

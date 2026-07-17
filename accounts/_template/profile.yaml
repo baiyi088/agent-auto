@@ -1,0 +1,15 @@
+{
+  "account_id": "template",
+  "name": "待配置账号",
+  "domain": "待配置领域",
+  "target_audience": "待配置目标用户",
+  "positioning": "待配置账号定位",
+  "content_pillars": ["支柱一"],
+  "forbidden_content": ["未经核验的事实"],
+  "keywords": ["关键词"],
+  "writing_style": "直接、具体、可核验",
+  "title_style": "问题或结论先行",
+  "forbidden_expressions": ["震惊", "封神", "吊打"],
+  "daily_output_count": 1,
+  "recommended_publish_times": ["12:00", "20:00"]
+}
